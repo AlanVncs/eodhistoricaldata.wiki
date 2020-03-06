@@ -1,34 +1,34 @@
 <pre>
-1. Getting started
+<a href="#1">1. Getting started</a>
     <a href="#1.1">1.1 Install</a>
-    1.2 Example
-2. Documentation
-    2.1 Setup
-    2.2 Financial Data
-        2.2.1 Technical Indicator
-        2.2.2 Intraday Historical Data
-        2.2.3 Bonds Fundamentals and Historical
-        2.2.4 Calendar: Upcoming Earnings, IPOs and Splits
-        2.2.5 Options Data
-        2.2.6 Live Stock Prices API
-        2.2.7 Fundamental Data: Stocks, ETFs, Mutual Funds, Indices
-        2.2.8 Historical Splits, Dividends and Short Interest
-        2.2.9 Stock Price Data (End-Of-Day Historical Data)
-    2.3. Exchanges (Stock Market)
-        2.3.1 Search API for Stocks, ETFs, Mutual Funds and Indices
-        2.3.2 ~~Trading Hours and Market Holidays~~
-        2.3.3 Bulk API for EOD, Splits and Dividends
-        2.3.4 Get Exchange Symbols
+    <a href="#1.2">1.2 Example</a>
+<a href="#2">2. Documentation</a>
+    <a href="#2.1">2.1 Setup</a>
+    <a href="#2.2">2.2 Financial Data</a>
+        <a href="#2.2.1">2.2.1 Technical Indicator</a>
+        <a href="#2.2.2">2.2.2 Intraday Historical Data</a>
+        <a href="#2.2.3">2.2.3 Bonds Fundamentals and Historical</a>
+        <a href="#2.2.4">2.2.4 Calendar: Upcoming Earnings, IPOs and Splits</a>
+        <a href="#2.2.5">2.2.5 Options Data</a>
+        <a href="#2.2.6">2.2.6 Live Stock Prices API</a>
+        <a href="#2.2.7">2.2.7 Fundamental Data: Stocks, ETFs, Mutual Funds, Indices</a>
+        <a href="#2.2.8">2.2.8 Historical Splits, Dividends and Short Interest</a>
+        <a href="#2.2.9">2.2.9 Stock Price Data (End-Of-Day Historical Data)</a>
+    <a href="2.3#">2.3. Exchanges (Stock Market)</a>
+        <a href="#2.3.1">2.3.1 Search API for Stocks, ETFs, Mutual Funds and Indices</a>
+        <a href="#2.3.2">2.3.2 ~~Trading Hours and Market Holidays~~</a>
+        <a href="#2.3.3">2.3.3 Bulk API for EOD, Splits and Dividends</a>
+        <a href="#2.3.4">2.3.4 Get Exchange Symbols</a>
 </pre>
 
 ***
 
-### 1. Getting started
+### <a name="1">1. Getting started</a>
 #### <a name="1.1">1.1 Install</a>
 ```
 $ npm install eodhistoricaldata
 ```
-#### 1.2 Example
+#### <a name="1.2">1.2 Example</a>
 ```js
 const eodAPI = require('eodhistoricaldata').default;
 // import eodAPI from "eodhistoricaldata";
@@ -51,9 +51,9 @@ As you can see, you must set up the module with your api token ([Get yours here]
 
 ***
 
-### 2. Documentation
+### <a name="2">2. Documentation</a>
 
-#### 2.1 Setup
+#### <a name="2.1">2.1 Setup</a>
 
 `eodAPI.setup(options)`
 - `options`
@@ -62,16 +62,16 @@ As you can see, you must set up the module with your api token ([Get yours here]
 
 Sets up the module with the API token and an exchange code
 
-#### 2.2 Financial Data
-##### 2.2.1 Technical Indicator
-##### 2.2.2 Intraday Historical Data
-##### 2.2.3 Bonds Fundamentals and Historical
-##### 2.2.4 Calendar: Upcoming Earnings, IPOs and Splits
-##### 2.2.5 Options Data
-##### 2.2.6 Live Stock Prices API
-##### 2.2.7 Fundamental Data: Stocks, ETFs, Mutual Funds, Indices
-##### 2.2.8 Historical Splits, Dividends and Short Interest
-##### 2.2.9 Stock Price Data (End-Of-Day Historical Data)
+#### <a name="2.2">2.2 Financial Data</a>
+##### <a name="2.2.1">2.2.1 Technical Indicator</a>
+##### <a name="2.2.2">2.2.2 Intraday Historical Data</a>
+##### <a name="2.2.3">2.2.3 Bonds Fundamentals and Historical</a>
+##### <a name="2.2.4">2.2.4 Calendar: Upcoming Earnings, IPOs and Splits</a>
+##### <a name="2.2.5">2.2.5 Options Data</a>
+##### <a name="2.2.6">2.2.6 Live Stock Prices API</a>
+##### <a name="2.2.7">2.2.7 Fundamental Data: Stocks, ETFs, Mutual Funds, Indices</a>
+##### <a name="2.2.8">2.2.8 Historical Splits, Dividends and Short Interest</a>
+##### <a name="2.2.9">2.2.9 Stock Price Data (End-Of-Day Historical Data)</a>
 `eodAPI.eod(symbols, options)`
 - `symbols` **required**
 - `options`
@@ -83,8 +83,8 @@ Sets up the module with the API token and an exchange code
 
 Sets up the module with the API token and an exchange code
 
-#### 2.3. Exchanges (Stock Market)
-##### 2.3.1 Search API for Stocks, ETFs, Mutual Funds and Indices
-##### 2.3.2 ~~Trading Hours and Market Holidays~~
-##### 2.3.3 Bulk API for EOD, Splits and Dividends
-##### 2.3.4 Get Exchange Symbols
+#### <a name="2.3">2.3. Exchanges (Stock Market)</a>
+##### <a name="2.3.1">2.3.1 Search API for Stocks, ETFs, Mutual Funds and Indices</a>
+##### <a name="2.3.2">2.3.2 ~~Trading Hours and Market Holidays~~</a>
+##### <a name="2.3.3">2.3.3 Bulk API for EOD, Splits and Dividends</a>
+##### <a name="2.3.4">2.3.4 Get Exchange Symbols</a>
