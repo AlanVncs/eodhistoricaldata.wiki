@@ -1,6 +1,6 @@
 <pre>
 1. Getting started
-    <a href="#test123">1.1 Install</a>
+    <a href="#1.1">1.1 Install</a>
     1.2 Example
 2. Documentation
     2.1 Setup
@@ -24,7 +24,7 @@
 ***
 
 ### 1. Getting started
-#### <a name="test123">1.1 Install</a>
+#### <a name="1.1">1.1 Install</a>
 ```
 $ npm install eodhistoricaldata
 ```
