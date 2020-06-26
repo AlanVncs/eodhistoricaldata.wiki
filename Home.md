@@ -9,13 +9,10 @@
     <a href="#2.2">2.2 Financial Data</a>
         <a href="#2.2.1">2.2.1 Technical Indicator</a>
         <a href="#2.2.2">2.2.2 Intraday Historical Data</a>
-        <a href="#2.2.3">2.2.3 Bonds Fundamentals and Historical</a>
-        <a href="#2.2.4">2.2.4 Calendar: Upcoming Earnings, IPOs and Splits</a>
-        <a href="#2.2.5">2.2.5 Options Data</a>
-        <a href="#2.2.6">2.2.6 Live Stock Prices API</a>
-        <a href="#2.2.7">2.2.7 Fundamental Data: Stocks, ETFs, Mutual Funds, Indices</a>
-        <a href="#2.2.8">2.2.8 Historical Splits, Dividends and Short Interest</a>
-        <a href="#2.2.9">2.2.9 Stock Price Data (End-Of-Day Historical Data)</a>
+        <a href="#2.2.3">2.2.3 Options Data</a>
+        <a href="#2.2.4">2.2.4 Live Stock Prices API</a>
+        <a href="#2.2.5">2.2.5 Historical Splits, Dividends and Short Interest</a>
+        <a href="#2.2.6">2.2.6 Stock Price Data (End-Of-Day Historical Data)</a>
     <a href="2.3#">2.3. Exchanges (Stock Market)</a>
         <a href="#2.3.1">2.3.1 Search API for Stocks, ETFs, Mutual Funds and Indices</a>
         <a href="#2.3.2">2.3.2 ~~Trading Hours and Market Holidays~~</a>
@@ -67,13 +64,10 @@ Sets up the module with the API token and an exchange code
 #### <a name="2.2">2.2 Financial Data</a>
 ##### <a name="2.2.1">2.2.1 Technical Indicator</a>
 ##### <a name="2.2.2">2.2.2 Intraday Historical Data</a>
-##### <a name="2.2.3">2.2.3 Bonds Fundamentals and Historical</a>
-##### <a name="2.2.4">2.2.4 Calendar: Upcoming Earnings, IPOs and Splits</a>
-##### <a name="2.2.5">2.2.5 Options Data</a>
-##### <a name="2.2.6">2.2.6 Live Stock Prices API</a>
-##### <a name="2.2.7">2.2.7 Fundamental Data: Stocks, ETFs, Mutual Funds, Indices</a>
-##### <a name="2.2.8">2.2.8 Historical Splits, Dividends and Short Interest</a>
-##### <a name="2.2.9">2.2.9 Stock Price Data (End-Of-Day Historical Data)</a>
+##### <a name="2.2.3">2.2.3 Options Data</a>
+##### <a name="2.2.4">2.2.4 Live Stock Prices API</a>
+##### <a name="2.2.5">2.2.5 Historical Splits, Dividends and Short Interest</a>
+##### <a name="2.2.6">2.2.6 Stock Price Data (End-Of-Day Historical Data)</a>
 `eodAPI.eod(symbols, options)`
 - `symbols` **required**
 - `options`
