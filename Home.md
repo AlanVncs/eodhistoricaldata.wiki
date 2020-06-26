@@ -73,7 +73,22 @@ Sets up the module with the API token and an exchange code
     - `order`
     - `fmt`
 ##### <a name="2.2.2">2.2.2 Intraday Historical Data</a>
+`eodAPI.intraday(symbols, options)`
+- `symbols` **required**
+- `options`
+    - `from`
+    - `to`
+    - `interval`
+    - `fmt`
 ##### <a name="2.2.3">2.2.3 Options Data</a>
+`eodAPI.options(symbols, options)`
+- `symbols` **required**
+- `options`
+    - `from`
+    - `to`
+    - `trade_date_from`
+    - `trade_date_to`
+    - `contract_name`
 ##### <a name="2.2.4">2.2.4 Live Stock Prices API</a>
 ##### <a name="2.2.5">2.2.5 Historical Splits, Dividends and Short Interest</a>
 ##### <a name="2.2.6">2.2.6 Stock Price Data (End-Of-Day Historical Data)</a>
