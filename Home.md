@@ -65,7 +65,7 @@ As you can see, you must set up the module with your api token ([Get yours here]
 Sets up the module with the API token and an exchange code
 
 ### <a name="2.2">2.2 Financial Data</a>
-#### <a name="2.2.1">2.2.1 Technical Indicator</a>
+#### <a name="2.2.1">2.2.1 Technical Indicator (NOT READY)</a>
 `eodAPI.technical(symbols, options)`
 - `symbols` **required**
 - `options`
@@ -75,7 +75,7 @@ Sets up the module with the API token and an exchange code
     - `period`
     - `order`
     - `fmt`
-#### <a name="2.2.2">2.2.2 Intraday Historical Data</a>
+#### <a name="2.2.2">2.2.2 Intraday Historical Data (NOT READY)</a>
 `eodAPI.intraday(symbols, options)`
 - `symbols` **required**
 - `options`
@@ -83,7 +83,7 @@ Sets up the module with the API token and an exchange code
     - `to`
     - `interval`
     - `fmt`
-#### <a name="2.2.3">2.2.3 Options Data</a>
+#### <a name="2.2.3">2.2.3 Options Data (NOT READY)</a>
 `eodAPI.options(symbols, options)`
 - `symbols` **required**
 - `options`
@@ -92,25 +92,25 @@ Sets up the module with the API token and an exchange code
     - `trade_date_from`
     - `trade_date_to`
     - `contract_name`
-#### <a name="2.2.4">2.2.4 Live Stock Prices API</a>
+#### <a name="2.2.4">2.2.4 Live Stock Prices API (NOT READY)</a>
 `eodAPI.real-time(symbols, options)`
 - `symbols` **required**
 - `options`
     - `fmt`
 #### <a name="2.2.5">2.2.5 Historical Splits, Dividends and Short Interest</a>
-##### <a name="2.2.5.1">2.2.5.1 Splits</a>
+##### <a name="2.2.5.1">2.2.5.1 Splits (NOT READY)</a>
 `eodAPI.splits(symbols, options)`
 - `symbols` **required**
 - `options`
     - `from`
     - `to`
-##### <a name="2.2.5.2">2.2.5.2 Dividends</a>
+##### <a name="2.2.5.2">2.2.5.2 Dividends (NOT READY)</a>
 `eodAPI.div(symbols, options)`
 - `symbols` **required**
 - `options`
     - `from`
     - `to`
-##### <a name="2.2.5.3">2.2.5.3 Shorts</a>
+##### <a name="2.2.5.3">2.2.5.3 Shorts (NOT READY)</a>
 `eodAPI.shorts(symbols, options)`
 - `symbols` **required**
 - `options`
@@ -130,8 +130,8 @@ Sets up the module with the API token and an exchange code
 
 Sets up the module with the API token and an exchange code
 
-### <a name="2.3">2.3. Exchanges (Stock Market)</a>
-#### <a name="2.3.1">2.3.1 Search API for Stocks, ETFs, Mutual Funds and Indices</a>
+### <a name="2.3">2.3. Exchanges (Stock Market) (NOT READY)</a>
+#### <a name="2.3.1">2.3.1 Search API for Stocks, ETFs, Mutual Funds and Indices (NOT READY)</a>
 #### <a name="2.3.2">2.3.2 ~~Trading Hours and Market Holidays~~</a>
-#### <a name="2.3.3">2.3.3 Bulk API for EOD, Splits and Dividends</a>
-#### <a name="2.3.4">2.3.4 Get Exchange Symbols</a>
+#### <a name="2.3.3">2.3.3 Bulk API for EOD, Splits and Dividends (NOT READY)</a>
+#### <a name="2.3.4">2.3.4 Get Exchange Symbols (NOT READY)</a>
