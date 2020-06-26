@@ -12,6 +12,9 @@
         <a href="#2.2.3">2.2.3 Options Data</a>
         <a href="#2.2.4">2.2.4 Live Stock Prices API</a>
         <a href="#2.2.5">2.2.5 Historical Splits, Dividends and Short Interest</a>
+            <a href="#2.2.5.1">2.2.5.1 Splits</a>
+            <a href="#2.2.5.2">2.2.5.2 Dividends</a>
+            <a href="#2.2.5.3">2.2.5.3 Interest</a>
         <a href="#2.2.6">2.2.6 Stock Price Data (End-Of-Day Historical Data)</a>
     <a href="2.3#">2.3. Exchanges (Stock Market)</a>
         <a href="#2.3.1">2.3.1 Search API for Stocks, ETFs, Mutual Funds and Indices</a>
