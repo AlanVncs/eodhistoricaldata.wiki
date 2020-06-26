@@ -62,6 +62,7 @@ As you can see, you must set up the module with your api token ([Get yours here]
 Sets up the module with the API token and an exchange code
 
 #### <a name="2.2">2.2 Financial Data</a>
+##### <a name="2.2.1">2.2.1 Technical Indicator</a>
 `eodAPI.technical(symbols, options)`
 - `symbols` **required**
 - `options`
@@ -71,7 +72,6 @@ Sets up the module with the API token and an exchange code
     - `period`
     - `order`
     - `fmt`
-##### <a name="2.2.1">2.2.1 Technical Indicator</a>
 ##### <a name="2.2.2">2.2.2 Intraday Historical Data</a>
 ##### <a name="2.2.3">2.2.3 Options Data</a>
 ##### <a name="2.2.4">2.2.4 Live Stock Prices API</a>
